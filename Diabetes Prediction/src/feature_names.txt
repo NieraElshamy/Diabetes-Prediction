@@ -1,0 +1,10 @@
+Pregnancies
+Glucose
+BloodPressure
+SkinThickness
+Insulin
+BodyMassIndex
+DiabetesPedigreeFunction
+Age
+BMI_Age_Ratio
+Glucose_BMI_Ratio
